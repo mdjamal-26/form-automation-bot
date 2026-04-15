@@ -1,0 +1,7 @@
+first_name,last_name,email,mobile,gender,hobby,city
+John,Doe,john@email.com,1234567890,Male,Sports,Delhi
+Jane,Smith,jane@email.com,9876543210,Female,Reading,Mumbai
+Rahul,Verma,rahul@email.com,9999999999,Male,Music,Chennai
+Raj,Sharma,raj@email.com,8888888888,Male,Sports,Pune
+Ajmal,Akhtar,ajmal@email.com,7777777777,Female,Sports,Dalla
+Sir,Jamal,jamal@email.com,4444444444,Male,Sports,Patna
